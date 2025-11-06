@@ -1,0 +1,14 @@
+D:\Cursos\Balta\POO\Aulas iniciais\Balta\bin\Debug\net9.0\Balta.exe
+D:\Cursos\Balta\POO\Aulas iniciais\Balta\bin\Debug\net9.0\Balta.deps.json
+D:\Cursos\Balta\POO\Aulas iniciais\Balta\bin\Debug\net9.0\Balta.runtimeconfig.json
+D:\Cursos\Balta\POO\Aulas iniciais\Balta\bin\Debug\net9.0\Balta.dll
+D:\Cursos\Balta\POO\Aulas iniciais\Balta\bin\Debug\net9.0\Balta.pdb
+D:\Cursos\Balta\POO\Aulas iniciais\Balta\obj\Debug\net9.0\Balta.GeneratedMSBuildEditorConfig.editorconfig
+D:\Cursos\Balta\POO\Aulas iniciais\Balta\obj\Debug\net9.0\Balta.AssemblyInfoInputs.cache
+D:\Cursos\Balta\POO\Aulas iniciais\Balta\obj\Debug\net9.0\Balta.AssemblyInfo.cs
+D:\Cursos\Balta\POO\Aulas iniciais\Balta\obj\Debug\net9.0\Balta.csproj.CoreCompileInputs.cache
+D:\Cursos\Balta\POO\Aulas iniciais\Balta\obj\Debug\net9.0\Balta.dll
+D:\Cursos\Balta\POO\Aulas iniciais\Balta\obj\Debug\net9.0\refint\Balta.dll
+D:\Cursos\Balta\POO\Aulas iniciais\Balta\obj\Debug\net9.0\Balta.pdb
+D:\Cursos\Balta\POO\Aulas iniciais\Balta\obj\Debug\net9.0\Balta.genruntimeconfig.cache
+D:\Cursos\Balta\POO\Aulas iniciais\Balta\obj\Debug\net9.0\ref\Balta.dll
